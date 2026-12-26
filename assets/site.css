@@ -1,0 +1,57 @@
+/* avoid-ai-design-ignore-file: SD1, SD9 (off-white #EDECE8 ground, charcoal #1F1F1F and coral #FC886F are MILÙLU's own palette from the Leftloft guideline, 26 Dec 2026) */
+@font-face{font-family:'Cormorant Garamond';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/cormorant-garamond-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/hanken-grotesk-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/hanken-grotesk-latin-500-normal.woff2) format('woff2')}
+:root{--ground:#EDECE8;--ink:#1F1F1F;--soft:#5A5958;--coral:#FC886F;--line:#D6D4CF}
+/* brand palette from Leftloft guideline (26 Dec 2026): off-white #EDECE8, charcoal #1F1F1F, coral #FC886F. Coral is 2:1 on off-white, so it is used only on charcoal, never as text on light pages. */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 19px/1.6 'Cormorant Garamond',Georgia,serif}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:var(--ink);color:var(--ground);padding:10px 14px;z-index:9}
+header.top{display:flex;align-items:center;justify-content:space-between;height:68px;padding:0 24px;border-bottom:1px solid var(--line)}
+header.top .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Hanken Grotesk',sans-serif;font-size:15px;letter-spacing:.06em;min-height:44px}
+.mark{width:26px;height:15px;fill:var(--ink)}
+.logotype{height:13px;width:58px;fill:var(--ink);display:block}
+header.top nav{display:flex;gap:4px}
+header.top nav a{font-family:'Hanken Grotesk',sans-serif;font-size:14px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 10px}
+main{max-width:640px;margin:0 auto;padding:0 24px}
+.hero{padding:64px 0 40px;border-bottom:1px solid var(--line)}
+.kicker{font-family:'Hanken Grotesk',sans-serif;font-size:14px;color:var(--soft);margin:0 0 18px}
+h1{font-weight:400;font-size:44px;line-height:1.08;margin:0 0 22px;letter-spacing:-.01em}
+.lede{font-size:23px;line-height:1.45;margin:0}
+.byline{font-family:'Hanken Grotesk',sans-serif;font-size:14px;color:var(--soft);margin:26px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+.photo{margin:40px 0;aspect-ratio:4/5;background:#EFE8DC;display:flex;align-items:flex-end;padding:16px}
+.photo span{font-family:'Hanken Grotesk',sans-serif;font-size:13px;color:var(--soft)}
+h2{font-weight:400;font-size:28px;line-height:1.2;margin:44px 0 14px}
+section.body p{margin:0 0 18px}
+.particulars{margin:44px 0;padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.particulars h2{margin-top:0}
+.particulars ul{list-style:none;margin:0;padding:0;font-family:'Hanken Grotesk',sans-serif;font-size:15px;line-height:1.9}
+.carried{margin:52px 0;display:grid;gap:18px}
+.carried img{width:100%;height:auto;display:block;background:#111}
+.carried h2,.carried p{margin:0}
+.cta{font-family:'Hanken Grotesk',sans-serif;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.sources{margin:52px 0 0;font-family:'Hanken Grotesk',sans-serif;font-size:14px;color:var(--soft)}
+.sources h2{font-family:'Hanken Grotesk',sans-serif;font-size:14px;margin:0 0 8px;color:var(--ink)}
+.sources ol{margin:0;padding-left:18px;line-height:1.8}
+.list{list-style:none;margin:0;padding:0}
+.list li{border-bottom:1px solid var(--line)}
+.list a{display:block;padding:26px 0;text-decoration:none}
+.list .k{font-family:'Hanken Grotesk',sans-serif;font-size:14px;color:var(--soft);display:block;margin-bottom:8px}
+.list .t{font-size:28px;line-height:1.2;display:block}
+.home{min-height:calc(100svh - 68px);display:flex;flex-direction:column;justify-content:center;padding:56px 24px}
+.home .big{width:90px;height:52px;margin:0 0 36px}
+.home .logotype{height:26px;width:115px;margin:0 0 28px}
+.home h1{font-size:52px}
+.home nav{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:36px}
+.langs{display:flex;gap:28px;margin-top:28px}
+.langs a{font-size:26px;min-height:44px;display:inline-flex;align-items:center}
+footer{max-width:640px;margin:72px auto 0;padding:28px 24px 40px;border-top:1px solid var(--line);font-family:'Hanken Grotesk',sans-serif;font-size:14px;color:var(--soft);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer>span{display:inline-flex;align-items:center;min-height:44px;gap:14px;flex-wrap:wrap}
+footer a{min-height:44px;display:inline-flex;align-items:center}
+.home+footer{margin-top:0}
+@media (min-width:900px){h1{font-size:60px}.home h1{font-size:72px}.lede{font-size:26px}.hero{padding-top:96px}}
