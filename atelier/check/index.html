@@ -15,6 +15,6 @@ try{const r=await fetch(API,{method:'POST',body:JSON.stringify({a:'open',t}),cre
 if(j.err==='login'){try{localStorage.removeItem(K)}catch(e){}return door('กรุณาเข้าใหม่อีกครั้ง')}
 if(j.err)throw 0;
 const raw=Uint8Array.from(atob(j.k.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),k=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']),h=await load('app.bin',k);
-window.BOOT={me:j.me,own:j.own,s:j.s,t,api:API,preview:()=>load('preview.bin',k)};
+window.BOOT={me:j.me,own:j.own,s:j.s,t,api:API,preview:()=>load('preview.bin',k),teach:()=>load('teach.bin',k)};
 document.open();document.write(h);document.close()}catch(e){door('เปิดไม่สำเร็จ',true)}})();
 </script></body></html>
